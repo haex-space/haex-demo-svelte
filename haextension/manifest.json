@@ -4,7 +4,7 @@
   "author": "Your Name",
   "description": "HaexHub SDK Demo for Svelte",
   "entry": "index.html",
-  "icon": "icon.png",
+  "icon": "icon.svg",
   "public_key": "0b018bedcf8dbd7640a54f9c90559230dace21161d99bdcac204afb036e96ea6",
   "signature": "",
   "permissions": {
