@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# HaexHub Extension
+./haextension/private.key
+*.haextension

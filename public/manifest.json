@@ -1,7 +1,0 @@
-{
-  "name": "haex-demo-svelte",
-  "version": "1.0.0",
-  "description": "HaexHub SDK Demo for Svelte",
-  "icon": "icon.svg",
-  "public_key": "demo_public_key_svelte_12345"
-}
