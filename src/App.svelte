@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { initHaexHub, haexHub } from '@haexhub/sdk/svelte';
+  import { initHaexHub, haexHub, context } from '@haexhub/sdk/svelte';
   import manifest from '../haextension/manifest.json';
 
   let status = '';
@@ -11,6 +11,14 @@
   onMount(() => {
     initHaexHub({ manifest });
   });
+
+  // React to context changes
+  $: if ($context) {
+    console.log('[haex-demo-svelte] Context changed:', $context);
+
+    // Here you would typically update your app's theme and locale
+    // Example: document.documentElement.classList.toggle('dark', $context.theme === 'dark')
+  }
 
   async function createTable() {
     try {
@@ -144,6 +152,25 @@
       <div class="card">
         <h2>Test Data ({testData.length} records)</h2>
         <pre>{JSON.stringify(testData, null, 2)}</pre>
+      </div>
+    {/if}
+
+    {#if $context}
+      <div class="card">
+        <h2>Application Context</h2>
+        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+          <div>
+            <span style="font-size: 0.875rem; font-weight: 500;">Theme:</span>
+            <code style="margin-left: 0.5rem;">{$context.theme}</code>
+          </div>
+          <div>
+            <span style="font-size: 0.875rem; font-weight: 500;">Locale:</span>
+            <code style="margin-left: 0.5rem;">{$context.locale}</code>
+          </div>
+          <div style="font-size: 0.75rem; color: #6b7280; margin-top: 0.5rem;">
+            The extension automatically updates when the user changes theme or language in HaexHub.
+          </div>
+        </div>
       </div>
     {/if}
   </div>
