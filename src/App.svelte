@@ -1,6 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
   import { initHaexHub, haexHub } from '@haexhub/sdk/svelte';
+  import manifest from '../haextension/manifest.json';
 
   let status = '';
   let tables: string[] = [];
@@ -8,7 +9,7 @@
   let isError = false;
 
   onMount(() => {
-    initHaexHub();
+    initHaexHub({ manifest });
   });
 
   async function createTable() {
@@ -279,21 +280,24 @@
     display: flex;
     align-items: center;
     gap: 0.5rem;
+    color: #111827;
   }
 
   .card code {
     font-family: monospace;
     font-size: 0.875rem;
-    background: #f3f4f6;
+    background: #e5e7eb;
+    color: #1f2937;
     padding: 0.25rem 0.5rem;
     border-radius: 0.25rem;
   }
 
   .card pre {
     font-family: monospace;
-    font-size: 0.75rem;
+    font-size: 0.875rem;
     overflow: auto;
-    background: #f9fafb;
+    background: #f3f4f6;
+    color: #1f2937;
     padding: 1rem;
     border-radius: 0.375rem;
     margin: 0;
