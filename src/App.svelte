@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { initHaexHub, haexHub, context } from '@haexhub/sdk/svelte';
+  import { initHaexHub, haexHub, context } from '@haex-space/sdk/svelte';
   import manifest from '../haextension/manifest.json';
 
   let status = '';

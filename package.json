@@ -8,8 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json",
-    "ext:dev": "haexhub dev",
-    "ext:build": "npm run build && haexhub sign dist -k ./haextension/private.key"
+    "ext:dev": "haex dev",
+    "ext:build": "npm run build && haex sign dist -k ./haextension/private.key"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^6.2.1",
@@ -21,6 +21,6 @@
     "vite": "^7.1.7"
   },
   "dependencies": {
-    "@haexhub/sdk": "^0.1.88"
+    "@haex-space/sdk": "^1.0.11"
   }
 }

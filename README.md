@@ -74,5 +74,5 @@ haex-demo-svelte/
 
 ## Learn More
 
-- [HaexHub SDK Documentation](https://github.com/haexhub/sdk)
+- [HaexHub SDK Documentation](https://github.com/haex/sdk)
 - [Svelte Documentation](https://svelte.dev)
